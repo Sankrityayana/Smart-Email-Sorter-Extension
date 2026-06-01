@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Smart Email Sorter Settings</title>
+    <link rel="stylesheet" href="options.css">
+  </head>
+  <body>
+    <main class="page">
+      <header class="topbar">
+        <div>
+          <h1>Smart Email Sorter Settings</h1>
+          <p>Control how visible Gmail and Outlook rows are prioritized on your device.</p>
+        </div>
+        <div class="topbarActions">
+          <button id="resetButton" type="button">Restore defaults</button>
+          <button id="saveButton" class="primary" type="button">Save settings</button>
+        </div>
+      </header>
+
+      <section class="section">
+        <h2>Sorting rules</h2>
+        <label class="toggle">
+          <input id="autoClassify" type="checkbox">
+          <span>Automatically classify visible email rows</span>
+        </label>
+
+        <div class="grid">
+          <label>
+            VIP senders
+            <span class="fieldHint">One sender or domain per line.</span>
+            <textarea id="vipSenders" rows="5" spellcheck="false"></textarea>
+          </label>
+          <label>
+            Critical keywords
+            <span class="fieldHint">Immediate action, deadlines, security, or payment risk.</span>
+            <textarea id="criticalKeywords" rows="5" spellcheck="false"></textarea>
+          </label>
+          <label>
+            High priority keywords
+            <span class="fieldHint">Work that should be reviewed soon.</span>
+            <textarea id="highKeywords" rows="5" spellcheck="false"></textarea>
+          </label>
+          <label>
+            Low priority keywords
+            <span class="fieldHint">Newsletters, promos, and routine updates.</span>
+            <textarea id="lowKeywords" rows="5" spellcheck="false"></textarea>
+          </label>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Privacy and access</h2>
+        <p class="hint">Email row text is classified locally. The extension requests access only for Gmail or Outlook after you enable a provider.</p>
+        <div class="oauthActions">
+          <button id="onboardingButton" type="button">Manage provider access</button>
+          <button id="privacyButton" type="button">Read privacy policy</button>
+        </div>
+      </section>
+
+      <p id="message" class="message" role="status"></p>
+    </main>
+    <script src="../shared/classifier.js"></script>
+    <script src="options.js"></script>
+  </body>
+</html>

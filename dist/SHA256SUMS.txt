@@ -1,0 +1,2 @@
+﻿efff4d65e28327d56c47fecb73ffd2812d3354ce731282f76cd9b77f50711d0d  dist/smart-email-sorter-1.0.0.zip
+5398020bc2928dbb8e8138d29bd4346b006fecf1eae4caf87b3a937339830b80  manifest.json

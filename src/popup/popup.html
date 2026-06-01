@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Smart Email Sorter</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="shell">
+      <header class="header">
+        <div class="mark" aria-hidden="true"></div>
+        <div>
+          <h1>Smart Email Sorter</h1>
+          <p id="statusText">Checking permissions...</p>
+        </div>
+      </header>
+
+      <section class="providers" aria-label="Provider access">
+        <article class="provider">
+          <div>
+            <h2>Gmail</h2>
+            <p id="gmailStatus">Not connected</p>
+          </div>
+          <button id="gmailButton" type="button">Enable</button>
+        </article>
+
+        <article class="provider">
+          <div>
+            <h2>Outlook</h2>
+            <p id="outlookStatus">Not connected</p>
+          </div>
+          <button id="outlookButton" type="button">Enable</button>
+        </article>
+      </section>
+
+      <section class="actions" aria-label="Sorter actions">
+        <button id="runButton" class="primary" type="button">Sort current inbox</button>
+        <button id="optionsButton" type="button">Settings</button>
+      </section>
+
+      <section class="summary" aria-label="Last run summary">
+        <div><strong id="criticalCount">0</strong><span>Critical</span></div>
+        <div><strong id="highCount">0</strong><span>High</span></div>
+        <div><strong id="normalCount">0</strong><span>Normal</span></div>
+        <div><strong id="lowCount">0</strong><span>Low</span></div>
+      </section>
+
+      <p id="message" class="message" role="status"></p>
+      <footer class="footer">
+        <button id="onboardingButton" type="button">Setup guide</button>
+        <button id="privacyButton" type="button">Privacy</button>
+      </footer>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

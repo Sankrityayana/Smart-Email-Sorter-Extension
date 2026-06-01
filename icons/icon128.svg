@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Smart Email Sorter">
+  <rect width="128" height="128" rx="24" fill="#17202a"/>
+  <path d="M24 34h80v60H24z" fill="#f8fafc"/>
+  <path d="m31 42 33 24 33-24" fill="none" stroke="#17202a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M76 82h21" stroke="#16a34a" stroke-width="10" stroke-linecap="round"/>
+  <path d="M76 66h28" stroke="#f59e0b" stroke-width="10" stroke-linecap="round"/>
+  <path d="M76 50h18" stroke="#dc2626" stroke-width="10" stroke-linecap="round"/>
+</svg>

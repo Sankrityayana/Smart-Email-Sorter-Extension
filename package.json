@@ -1,0 +1,12 @@
+{
+  "name": "smart-email-sorter-extension",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Manifest V3 extension that locally adds priority badges to Gmail and Outlook inboxes.",
+  "scripts": {
+    "test": "node --test tests",
+    "validate": "node scripts/validate-extension.mjs",
+    "final-check": "powershell -ExecutionPolicy Bypass -File scripts/final-check.ps1",
+    "package": "powershell -ExecutionPolicy Bypass -File scripts/package-extension.ps1"
+  }
+}

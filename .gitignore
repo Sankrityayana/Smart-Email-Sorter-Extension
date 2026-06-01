@@ -1,0 +1,8 @@
+node_modules/
+npm-debug.log*
+
+# Keep release artifacts, but ignore extracted package staging output.
+dist/smart-email-sorter-1.0.0/
+
+.DS_Store
+Thumbs.db

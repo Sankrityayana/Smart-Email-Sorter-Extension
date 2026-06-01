@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Set up Smart Email Sorter</title>
+    <link rel="stylesheet" href="onboarding.css">
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <div class="mark" aria-hidden="true"></div>
+        <h1>Sort your inbox by priority, locally.</h1>
+        <p>Smart Email Sorter adds simple priority badges to Gmail and Outlook message rows after you grant access to those sites.</p>
+      </section>
+
+      <section class="panel">
+        <h2>Choose where it can run</h2>
+        <div class="providers">
+          <article>
+            <div>
+              <h3>Gmail</h3>
+              <p id="gmailStatus">Off until you allow access</p>
+            </div>
+            <button id="gmailButton" type="button">Enable Gmail</button>
+          </article>
+          <article>
+            <div>
+              <h3>Outlook</h3>
+              <p id="outlookStatus">Off until you allow access</p>
+            </div>
+            <button id="outlookButton" type="button">Enable Outlook</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Privacy basics</h2>
+        <ul>
+          <li>Email row text is classified on your device.</li>
+          <li>No email content is sold, shared, or used for ads.</li>
+          <li>OAuth is optional and only starts from the settings page.</li>
+        </ul>
+        <div class="actions">
+          <button id="settingsButton" class="primary" type="button">Open settings</button>
+          <button id="privacyButton" type="button">Read privacy policy</button>
+        </div>
+      </section>
+
+      <p id="message" class="message" role="status"></p>
+    </main>
+    <script src="onboarding.js"></script>
+  </body>
+</html>

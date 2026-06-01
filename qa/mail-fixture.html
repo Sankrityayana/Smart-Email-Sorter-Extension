@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Smart Email Sorter QA Fixture</title>
+    <style>
+      :root {
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        color: #17202a;
+        background: #f7f8fa;
+      }
+
+      body {
+        margin: 0;
+        padding: 32px;
+      }
+
+      main {
+        width: min(980px, 100%);
+        margin: 0 auto;
+      }
+
+      h1 {
+        margin: 0 0 8px;
+        font-size: 28px;
+      }
+
+      p {
+        margin: 0 0 20px;
+        color: #64748b;
+      }
+
+      table,
+      .outlook-list {
+        width: 100%;
+        border-collapse: collapse;
+        border: 1px solid #e1e6ed;
+        border-radius: 8px;
+        overflow: hidden;
+        background: #ffffff;
+      }
+
+      tr[role="row"],
+      div[role="option"] {
+        border-bottom: 1px solid #e1e6ed;
+      }
+
+      td,
+      div[role="option"] {
+        padding: 14px;
+      }
+
+      div[role="option"] {
+        display: grid;
+        grid-template-columns: 180px 1fr;
+        gap: 14px;
+      }
+
+      section {
+        margin-top: 28px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Smart Email Sorter QA Fixture</h1>
+      <p>Use this page as a local structure reference when manually checking row parsing and badge styling.</p>
+
+      <section>
+        <h2>Gmail-like rows</h2>
+        <table role="grid">
+          <tbody>
+            <tr role="row" jscontroller="qa">
+              <td>founder@example.com</td>
+              <td>Urgent customer escalation</td>
+              <td>Action required before the deadline</td>
+            </tr>
+            <tr role="row" jscontroller="qa">
+              <td>newsletter@example.com</td>
+              <td>Weekly newsletter</td>
+              <td>Digest and unsubscribe link</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section>
+        <h2>Outlook-like rows</h2>
+        <div class="outlook-list" role="listbox">
+          <div role="option" aria-posinset="1" aria-label="Unread message with attachment">
+            <strong>client@example.com</strong>
+            <span>Proposal review Contract attached for approval</span>
+          </div>
+          <div role="option" aria-posinset="2">
+            <strong>updates@example.com</strong>
+            <span>Promotion Product webinar and sale</span>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
